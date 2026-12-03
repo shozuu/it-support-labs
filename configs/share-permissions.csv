@@ -1,0 +1,5 @@
+"Name","AccountName","AccessControlType","AccessRight"
+"HR","BUILTIN\Administrators","Allow","Full"
+"HR","NT AUTHORITY\Authenticated Users","Allow","Change"
+"Sales","BUILTIN\Administrators","Allow","Full"
+"Sales","NT AUTHORITY\Authenticated Users","Allow","Change"

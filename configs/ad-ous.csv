@@ -1,0 +1,7 @@
+"Name","DistinguishedName"
+"Domain Controllers","OU=Domain Controllers,DC=adlab,DC=test"
+"Employees","OU=Employees,DC=adlab,DC=test"
+"Groups","OU=Groups,DC=adlab,DC=test"
+"HR","OU=HR,OU=Employees,DC=adlab,DC=test"
+"Sales","OU=Sales,OU=Employees,DC=adlab,DC=test"
+"Workstations","OU=Workstations,DC=adlab,DC=test"

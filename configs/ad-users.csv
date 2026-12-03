@@ -1,0 +1,8 @@
+"SamAccountName","Name","Department","Title","Enabled","DistinguishedName","Groups"
+"Administrator","Administrator",,,"True","CN=Administrator,CN=Users,DC=adlab,DC=test","Group Policy Creator Owners; Domain Admins; Enterprise Admins; Schema Admins; Administrators"
+"Guest","Guest",,,"False","CN=Guest,CN=Users,DC=adlab,DC=test","Guests"
+"krbtgt","krbtgt",,,"False","CN=krbtgt,CN=Users,DC=adlab,DC=test","Denied RODC Password Replication Group"
+"test-user1","Test User1",,,"True","CN=Test User1,CN=Users,DC=adlab,DC=test",""
+"hr.user1","HR User1",,,"True","CN=HR User1,OU=HR,OU=Employees,DC=adlab,DC=test","GG-HR"
+"sales.user1","Sales User1",,,"True","CN=Sales User1,OU=Sales,OU=Employees,DC=adlab,DC=test","GG-Sales"
+"maria.santos","Maria Santos","HR","HR Assistant","True","CN=Maria Santos,OU=HR,OU=Employees,DC=adlab,DC=test","GG-HR"
